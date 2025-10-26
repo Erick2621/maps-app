@@ -1,6 +1,6 @@
 
 
-import { PermissionStatus } from '@/app/infrastructure/interfaces/location';
+import { PermissionStatus } from '@/infrastructure/interfaces/location';
 import * as Location from 'expo-location';
 import { Alert, Linking } from 'react-native';
 

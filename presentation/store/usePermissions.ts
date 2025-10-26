@@ -1,5 +1,5 @@
-import { PermissionStatus } from '@/app/infrastructure/interfaces/location';
 import { checkLocationPermission, requestLocationPermission } from '@/core/actions/permissions/location';
+import { PermissionStatus } from '@/infrastructure/interfaces/location';
 import { create } from 'zustand';
 
 
